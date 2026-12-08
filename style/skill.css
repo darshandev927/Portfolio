@@ -1,0 +1,9 @@
+.skillset{
+    border: 1px solid #253449 ;
+    padding: 12px;
+    margin: 8px;
+    border-radius: 8px;
+    background-color: aliceblue;
+    color: darkslategray;
+    width: 40vw;
+}
